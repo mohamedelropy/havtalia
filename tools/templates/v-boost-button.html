@@ -1,0 +1,85 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:"Fraunces";src:url(../node_modules/@fontsource-variable/fraunces/files/fraunces-latin-full-normal.woff2) format("woff2");font-weight:100 900}
+@font-face{font-family:"Fraunces";src:url(../node_modules/@fontsource-variable/fraunces/files/fraunces-latin-full-italic.woff2) format("woff2");font-weight:100 900;font-style:italic}
+@font-face{font-family:"Sch";src:url(../node_modules/@fontsource/schibsted-grotesk/files/schibsted-grotesk-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:"Sch";src:url(../node_modules/@fontsource/schibsted-grotesk/files/schibsted-grotesk-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:"Sch";src:url(../node_modules/@fontsource/schibsted-grotesk/files/schibsted-grotesk-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:"JBM";src:url(../node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-600-normal.woff2);font-weight:600}
+:root{--ink:#121815;--forest:#1D4A37;--hi:#FF6B1A;--sand:#F4F1EA;--muted:#6B746F;--lime:#C9E27A}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#121815}
+#v{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Sch,sans-serif}
+.sc{position:absolute;inset:0;opacity:0}
+.disp{font-family:Fraunces,serif;font-weight:640;letter-spacing:-.012em;line-height:.98}
+.mono{font-family:JBM,monospace;letter-spacing:.14em;text-transform:uppercase;font-size:32px}
+.a{position:absolute;left:80px;right:80px}
+#cap{position:absolute;left:60px;right:60px;bottom:250px;text-align:center;z-index:20}
+#cap span{display:inline-block;background:rgba(0,0,0,.82);color:#fff;font:800 50px/1.25 Sch;padding:14px 26px;border-radius:18px}
+#cap b{color:#C9E27A}
+#bar{position:absolute;left:0;top:0;height:10px;background:#FF6B1A;z-index:30}
+#tag{position:absolute;top:70px;left:80px;z-index:25;display:flex;gap:16px;align-items:center;font:700 30px Sch}
+#tag img{width:62px;height:62px;border-radius:50%;background:#fff;object-fit:contain;padding:6px}
+.offer{position:absolute;left:80px;right:80px;border-radius:36px;padding:44px}
+.offer .pr{font:700 150px/1 Fraunces}
+.offer p{font:800 54px/1.2 Sch;margin-top:16px}
+.offer .g{margin-top:26px;padding-top:24px;border-top:2px solid currentColor;font:700 36px/1.3 Sch;opacity:.9}
+.cm{position:absolute;left:80px;right:80px;display:flex;align-items:center;gap:24px;background:#fff;color:#121815;border-radius:30px;padding:24px 30px;box-shadow:0 24px 60px -24px rgba(0,0,0,.4)}
+.cm .av{width:80px;height:80px;border-radius:50%;background:#1D4A37}
+.cm small{font:600 26px JBM;color:#6B746F;letter-spacing:.1em;text-transform:uppercase}
+.cm .w{font:800 64px Sch;color:#FF6B1A;min-height:70px}
+.cm .heart{margin-left:auto;font-size:56px;color:#FF6B1A}
+
+.sc{background:linear-gradient(#F4F1EA 62%,#ece6d8);color:#121815}
+.hk{position:absolute;left:80px;right:80px;font:640 120px/1.02 Fraunces;letter-spacing:-.015em}
+.btn{position:absolute;left:150px;right:150px;top:1030px;border-radius:40px;background:#FF6B1A;color:#fff;font:800 90px Sch;text-align:center;padding:60px 0;box-shadow:0 30px 70px -30px rgba(0,0,0,.45)}
+.x{position:absolute;left:110px;right:110px;top:1128px;height:18px;border-radius:9px;background:#121815}
+.card{position:absolute;left:80px;right:80px;border-radius:36px;padding:48px 54px;box-shadow:0 30px 70px -30px rgba(0,0,0,.35)}
+.card small{display:block;font:600 32px JBM;letter-spacing:.14em;text-transform:uppercase;margin-bottom:20px}
+.card p{font:800 62px/1.22 Sch}
+</style></head><body><div id="v"><div id="bar"></div><div id="tag" style="color:#121815"><img src="../assets/logo.webp">@havtaliallc</div>
+<div class="sc" id="s0"><div class="a mono" style="top:260px;color:#1D4A37" data-d=".05">Home service owners</div>
+<div class="hk" style="top:340px;font-size:132px" data-d=".1">Hitting “Boost” and <span style="color:#FF6B1A;font-style:italic">hoping</span> the phone rings?</div>
+<div class="btn" data-d="1.0" data-m="pop">Boost</div><div class="x" data-d="2.3" data-m="slam" data-r="-8"></div></div>
+<div class="sc" id="s1"><div class="a mono" style="top:300px;color:#6B746F" data-d=".1">Quick isn't complete</div>
+<div class="card" style="top:400px;background:#fff" data-d=".2"><small style="color:#6B746F">Boost button</small><p>Fast to launch.<br>Fewer controls.</p></div>
+<div class="card" style="top:850px;background:#121815;color:#F4F1EA" data-d="1.8" data-m="pop"><small style="color:#C9E27A">Full campaign</small><p>More say over goal, audience, placements and testing.</p></div></div>
+<div class="sc" id="s2"><div class="a mono" style="top:260px;color:#1D4A37" data-d=".05">Mistake 1 of 3</div>
+<div class="hk" style="top:340px" data-d=".15">Chasing likes</div>
+<div class="card" style="top:690px;background:#fff" data-d=".9"><small style="color:#6B746F">✕ The boost habit</small><p>Judging it by likes and views.</p></div>
+<div class="card" style="top:1100px;background:#1D4A37;color:#F4F1EA" data-d="2.2" data-m="pop"><small style="color:#C9E27A">✓ Do this</small><p>Pick a goal that gets messages or leads.</p></div></div>
+<div class="sc" id="s3"><div class="a mono" style="top:260px;color:#1D4A37" data-d=".05">Mistake 2 of 3</div>
+<div class="hk" style="top:340px" data-d=".15">Any random post</div>
+<div class="card" style="top:690px;background:#fff" data-d=".9"><small style="color:#6B746F">✕ The boost habit</small><p>Boosting whatever you posted last.</p></div>
+<div class="card" style="top:1100px;background:#1D4A37;color:#F4F1EA" data-d="2.2" data-m="pop"><small style="color:#C9E27A">✓ Do this</small><p>One service, one city.<br>“Roof leak in Dayton?”</p></div></div>
+<div class="sc" id="s4"><div class="a mono" style="top:260px;color:#1D4A37" data-d=".05">Mistake 3 of 3</div>
+<div class="hk" style="top:340px" data-d=".15">Slow follow-up</div>
+<div class="card" style="top:690px;background:#fff" data-d=".9"><small style="color:#6B746F">✕ The boost habit</small><p>Checking the inbox tonight.</p></div>
+<div class="card" style="top:1100px;background:#1D4A37;color:#F4F1EA" data-d="2.2" data-m="pop"><small style="color:#C9E27A">✓ Do this</small><p>Text every new lead back fast.</p></div></div>
+<div class="sc" id="s5"><div class="a disp" style="top:300px;font-size:120px" data-d=".15">Want us to build it and <span style="font-style:italic;color:#FF6B1A">run</span> it?</div>
+<div class="card" style="top:760px;background:#1D4A37;color:#F4F1EA" data-d=".9" data-m="pop"><small style="color:#C9E27A">For your company</small><p>Facebook &amp; Instagram ads + appointment setting</p></div>
+<div class="cm" data-d="1.4" style="top:1260px"><div class="av"></div><div><small>Comment</small><div class="w" id="w"></div></div><div class="heart">♥</div></div></div>
+<div id="cap"><span></span></div></div><script>var DUR=30;var S=[[0, 4.3], [4.3, 8.9], [8.9, 14.1], [14.1, 19.2], [19.2, 24.2], [24.2, 30]];var VO=[[0.3, "v0", "Home service owners. Hitting Boost and hoping the phone rings?", 3.71], [4.5, "v1", "A boost is quick. But you get fewer controls than a full campaign.", 4.16], [9.1, "v2", "Mistake one. Chasing likes. Pick a goal that gets you messages or leads.", 4.71], [14.3, "v3", "Mistake two. Boosting any random post. Show one service, in one city.", 4.61], [19.4, "v4", "Mistake three. Slow follow up. Text every new lead back fast.", 4.5], [24.4, "v5", "Want us to build and run it for your company? Comment BOOK.", 3.41]];var KEY=/^(Boost|Boost\?|likes\.|messages|leads\.|one|city\.|fast\.|BOOK\.?)$/i;function custom(t){
+var b=S[5][0],k=Math.floor(cl((t-(b+2.4))/0.7)*4);$("w").textContent="BOOK".slice(0,k)+((t*2|0)%2&&k<4?"|":"");}
+function cl(x){return x<0?0:x>1?1:x}
+function e(t,a,b){var x=cl((t-a)/(b-a));return 1-Math.pow(1-x,3)}
+function bk(t,a,b){var x=cl((t-a)/(b-a)),c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)}
+function $(id){return document.getElementById(id)}
+function q(s){return document.querySelector(s)}
+var CH=[];VO.forEach(function(v){var w=v[2].split(" "),n=Math.ceil(w.length/4),per=v[3]/n;for(var i=0;i<n;i++)CH.push([v[0]+i*per,v[0]+(i+1)*per,w.slice(i*4,i*4+4)]);});
+function render(t){
+  $("bar").style.width=(t/DUR*100)+"%";
+  S.forEach(function(s,i){var el=$("s"+i),o=0;if(t>=s[0]&&t<s[1])o=1;if(i>0&&t>=s[0]&&t<s[0]+.25)o=e(t,s[0],s[0]+.25);el.style.opacity=o;
+    el.querySelectorAll("[data-d]").forEach(function(x){var a=s[0]+parseFloat(x.dataset.d),m=x.dataset.m||"up";
+      var o2=e(t,a,a+.35),b2=bk(t,a,a+.55);
+      if(m=="up")x.style.transform="translateY("+((1-b2)*90)+"px)";
+      if(m=="pop")x.style.transform="scale("+(.5+.5*b2)+")";
+      if(m=="left")x.style.transform="translateX("+((1-b2)*-400)+"px)";
+      if(m=="right")x.style.transform="translateX("+((1-b2)*400)+"px)";
+      if(m=="slam")x.style.transform="scale("+(1+1.2*(1-e(t,a,a+.3)))+") rotate("+(x.dataset.r||0)+"deg)";
+      x.style.opacity=o2;});});
+  if(window.custom)custom(t);
+  var c=CH.filter(function(c){return t>=c[0]&&t<c[1]})[0],sp=q("#cap span");
+  if(c){sp.style.display="inline-block";sp.innerHTML=c[2].map(function(w){return KEY.test(w)?"<b>"+w+"</b>":w}).join(" ");}else sp.style.display="none";
+}
+render(0);
+</script></body></html>
