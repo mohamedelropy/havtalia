@@ -5,132 +5,52 @@
 @font-face{font-family:"Sch";src:url(../node_modules/@fontsource/schibsted-grotesk/files/schibsted-grotesk-latin-700-normal.woff2);font-weight:700}
 @font-face{font-family:"Sch";src:url(../node_modules/@fontsource/schibsted-grotesk/files/schibsted-grotesk-latin-800-normal.woff2);font-weight:800}
 @font-face{font-family:"JBM";src:url(../node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-600-normal.woff2);font-weight:600}
-:root{--ink:#121815;--forest:#1D4A37;--hi:#FF6B1A;--sand:#F4F1EA;--muted:#6B746F;--red:#E2462E;--wa:#25D366;--lime:#C9E27A}
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
-#v{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Sch,sans-serif}
-.sc{position:absolute;inset:0;opacity:0}
-.disp{font-family:Fraunces,serif;font-weight:640;letter-spacing:-.012em;line-height:.98;word-spacing:.04em}
-.mono{font-family:JBM,monospace;letter-spacing:.14em;text-transform:uppercase;font-size:32px}
-.a{position:absolute;left:80px;right:80px}
-.hl{color:var(--hi);font-style:italic}
-.grain{position:absolute;inset:0;background:radial-gradient(circle at 20% 10%,rgba(255,255,255,.06),transparent 50%),radial-gradient(circle at 90% 90%,rgba(255,107,26,.12),transparent 45%)}
 
-#cap{position:absolute;left:60px;right:60px;bottom:250px;text-align:center;z-index:20}
-#cap span{display:inline-block;background:rgba(0,0,0,.82);color:#fff;font:800 50px/1.25 Sch;padding:14px 26px;border-radius:18px}
-#cap b{color:var(--lime)}
-#bar{position:absolute;left:0;top:0;height:10px;background:var(--hi);z-index:30}
-#tag{position:absolute;top:70px;left:80px;z-index:25;display:flex;gap:16px;align-items:center;color:#fff;font:700 30px Sch}
-#tag img{width:62px;height:62px;border-radius:50%;background:#fff;object-fit:contain;padding:6px}
-#s0{background:var(--ink);color:var(--sand)}
-#s0 .k{top:400px;color:var(--hi)}#s0 .h{top:480px;font-size:132px}
-.srch{position:absolute;left:90px;right:90px;top:1130px;background:#fff;border-radius:60px;padding:30px 40px;font:600 42px Sch;color:#333;box-shadow:0 30px 80px rgba(0,0,0,.5)}
-.res{position:absolute;left:90px;right:90px;top:1290px;color:#bbb;font:600 38px/1.4 Sch}
-.res b{color:var(--red);font-size:44px}
-#s1{background:#E9E6DF;color:var(--ink)}
-#s1 .h{top:230px;font-size:92px;text-align:center}
-.ph{position:absolute;left:230px;right:230px;top:480px;height:1060px;background:#fff;border-radius:60px;border:14px solid #121815;overflow:hidden;box-shadow:0 40px 90px -20px rgba(0,0,0,.45)}
-.ph .url{background:#eee;margin:26px 24px 0;border-radius:30px;padding:14px 24px;font:600 26px JBM;color:#555}
-.ph .hero{margin:22px 0 0;height:300px;background:linear-gradient(135deg,var(--forest),#2E6B4F);color:#fff;padding:36px 30px;font:640 54px/1 Fraunces}
-.ph .hero small{display:block;font:600 22px JBM;color:var(--lime);letter-spacing:.12em;margin-bottom:12px;text-transform:uppercase}
-.blk{position:absolute;left:24px;right:24px;border-radius:22px;background:#F4F1EA;padding:22px 26px;font:800 34px Sch;color:var(--forest)}
-.blk small{display:block;font:600 24px Sch;color:var(--muted);margin-top:4px}
-.callb{position:absolute;left:24px;right:24px;bottom:30px;background:var(--hi);color:#fff;text-align:center;border-radius:22px;padding:26px;font:800 40px Sch}
-#s2{background:var(--hi);color:#fff;text-align:center}
-#s2 .k{top:420px;color:#fff;text-align:center}
-#s2 .big{position:absolute;left:0;right:0;top:560px;font:640 300px/1 Fraunces;letter-spacing:-.03em}
-#s2 .big span{font-size:110px;letter-spacing:0}
-#s2 .sub{top:960px;font:800 64px/1.15 Sch;text-align:center}
-#s2 .pill{position:absolute;left:50%;top:1260px;margin-left:-250px;width:500px;background:var(--ink);color:var(--lime);font:800 50px Sch;padding:20px;border-radius:999px;text-align:center}
-#s3{background:var(--forest);color:var(--sand)}
-#s3 .h{top:230px;font-size:100px;text-align:center}
-#s3 .ph{top:520px;height:960px;left:250px;right:250px}
-.ntf{position:absolute;left:120px;right:120px;top:1180px;background:#fff;border-radius:34px;padding:26px 30px;color:#111;display:flex;gap:22px;align-items:center;box-shadow:0 30px 80px rgba(0,0,0,.5);z-index:5}
-.ntf .ic{width:84px;height:84px;border-radius:22px;background:var(--wa);display:grid;place-items:center;color:#fff;font:800 48px Sch;flex:none}
-.ntf b{font:800 32px Sch;display:block}.ntf p{font:600 32px/1.3 Sch;color:#333}
-#s4{background:var(--ink);color:var(--sand)}
-#s4 .h{top:300px;font-size:120px;text-align:center}
-#s4 .tod{position:absolute;left:50%;top:760px;margin-left:-300px;width:600px;text-align:center;background:var(--hi);color:#fff;font:800 56px Sch;padding:22px;border-radius:999px}
-.cm{position:absolute;left:100px;right:100px;top:960px;background:#1E2522;border-radius:34px;padding:34px;display:flex;gap:24px;align-items:center}
-.cm .av{width:96px;height:96px;border-radius:50%;background:linear-gradient(135deg,#8BBF7A,#2E6B4F);flex:none}
-.cm small{font:600 28px Sch;color:#9AA39E;display:block}.cm .w{font:800 76px Sch;color:#fff;letter-spacing:.04em}.cm .heart{margin-left:auto;font-size:56px;color:var(--red)}
-#s4 .brand{top:1330px;display:flex;justify-content:center;align-items:center;gap:24px;font:800 52px Sch;color:#fff}
-#s4 .brand img{width:110px;height:110px;border-radius:50%;background:#fff;padding:10px;object-fit:contain}
-#s4 .brand small{display:block;font:600 30px JBM;color:var(--hi);letter-spacing:.1em}
-</style></head><body><div id="v">
-<div id="bar"></div><div id="tag"><img src="../assets/logo.webp"><span>@havtaliallc</span></div>
-<div class="sc" id="s0"><div class="grain"></div><div class="a mono k">Home service owners</div>
- <div class="a disp h"><div>Customers</div><div>google you</div><div class="hl">before they</div><div class="hl">call.</div></div>
- <div class="srch" id="srch">🔍 <span id="q"></span></div>
- <div class="res" id="res"><b>No website found.</b><br>Next company on the list →</div></div>
-<div class="sc" id="s1"><div class="a disp h">A full website,<br>built for you</div>
- <div class="ph" id="ph1"><div class="url">yourcompany.com</div>
-  <div class="hero" id="hero"><small>Your company name</small>Fast, trusted<br>home service</div>
-  <div class="blk" id="k1" style="top:600px">Your services<small>Everything you offer, in one place</small></div>
-  <div class="blk" id="k2" style="top:760px">Your work<small>Photos of real jobs</small></div>
-  <div class="blk" id="k3" style="top:900px">Contact<small>Easy for homeowners to reach you</small></div></div></div>
-<div class="sc" id="s2"><div class="a mono k">Today only</div><div class="big" id="big"><span>$</span>49</div>
- <div class="a sub" id="sub">per month<br>full website for your business</div><div class="pill" id="pill">TODAY ONLY</div></div>
-<div class="sc" id="s3"><div class="a disp h">A real site that<br>gets <span class="hl">calls</span></div>
- <div class="ph"><div class="url">yourcompany.com</div><div class="hero"><small>Your company name</small>Fast, trusted<br>home service</div>
-  <div class="blk" style="top:470px">Your services<small>Everything you offer, in one place</small></div>
-  <div class="blk" style="top:620px">Your work<small>Photos of real jobs</small></div>
-  <div class="callb" id="callb">📞 Call now</div></div>
- <div class="ntf" id="ntf"><div class="ic">📞</div><div><b>New call</b><p>"Saw your site. Can you quote my job?"</p></div></div></div>
-<div class="sc" id="s4"><div class="grain"></div><div class="a disp h">Website for<br><span class="hl">$49/month</span></div>
- <div class="tod" id="tod">TODAY ONLY</div>
- <div class="cm" id="cm"><div class="av"></div><div><small>Comment</small><div class="w" id="w"></div></div><div class="heart">♥</div></div>
- <div class="a brand" id="brand"><img src="../assets/logo.webp"><div>Havtalia<small>Estimates for home service</small></div></div></div>
-<div id="cap"><span></span></div></div>
-<script>
-var DUR=23;
-var S=[[0,5.4],[5.4,9.4],[9.4,12.0],[12.0,16.6],[16.6,DUR]];
-var VO=[[0.3,"a0","Home service owners. Homeowners look you up before they call. What do they find?",4.78],
-[5.6,"a1","Today only, we will build a full website for your business.",3.5],
-[9.5,"a2","Just forty nine dollars a month.",2.05],
-[12.2,"a3","A real site that shows your work, and gets homeowners to call you.",4.12],
-[16.8,"a4","Today only. Comment BOOK, and we will get you started.",3.33]];
-var KEY=/^(full|website|forty|nine|today|BOOK,?|call|only)/i;
-var CH=[];VO.forEach(function(v){var w=v[2].split(" "),n=Math.ceil(w.length/4),per=v[3]/n;for(var i=0;i<n;i++)CH.push([v[0]+i*per,v[0]+(i+1)*per,w.slice(i*4,i*4+4)]);});
+:root{--ink:#121815;--forest:#1D4A37;--hi:#FF6B1A;--sand:#F4F1EA;--lime:#C9E27A;--red:#E2462E}
+*{box-sizing:border-box;margin:0;padding:0}html,body{width:1080px;height:1920px;overflow:hidden;background:#121815}
+#v{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Sch,sans-serif}
+.sc{position:absolute;inset:0;opacity:0;padding:0 80px;display:flex;flex-direction:column;justify-content:center;gap:26px}
+.sc.ink{background:#121815;color:#F4F1EA}.sc.forest{background:#1D4A37;color:#F4F1EA}.sc.orange{background:#FF6B1A;color:#121815}.sc.sand{background:#F4F1EA;color:#121815}
+.glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 15% 8%,rgba(255,255,255,.07),transparent 50%),radial-gradient(circle at 90% 92%,rgba(255,107,26,.16),transparent 45%)}
+.k{font:600 34px JBM;letter-spacing:.14em;text-transform:uppercase;color:#FF6B1A}.forest .k{color:#C9E27A}.orange .k{color:#121815}
+.t{font:640 168px/.98 Fraunces;letter-spacing:-.02em}.t.m{font-size:122px}.t.s{font-size:96px}
+.t em{color:#FF6B1A;font-style:italic}.forest .t em{color:#C9E27A}.orange .t em{color:#fff}.sand .t em{color:#FF6B1A}
+.sub{font:700 48px/1.2 Sch;opacity:.9}
+.row{display:flex;gap:28px;align-items:center;background:rgba(255,255,255,.09);border:2px solid rgba(255,255,255,.16);border-radius:34px;padding:34px}
+.sand .row{background:#fff;border-color:rgba(0,0,0,.08)}
+.row .n{width:96px;height:96px;border-radius:50%;background:#C9E27A;color:#1D4A37;display:grid;place-items:center;font:800 50px Sch;flex:none}
+.row b{display:block;font:800 50px/1.12 Sch}.row p{font:600 34px/1.3 Sch;opacity:.75;margin-top:6px}
+.big{font:700 380px/.85 Fraunces;letter-spacing:-.05em}.big.o{color:#FF6B1A}.big.l{color:#C9E27A}.big.w{color:#fff}
+.pill{display:inline-block;align-self:flex-start;background:#FF6B1A;color:#fff;font:800 54px Sch;padding:20px 40px;border-radius:999px}
+.orange .pill{background:#121815;color:#C9E27A}
+.bar{height:34px;border-radius:17px;background:rgba(255,255,255,.14);overflow:hidden}.bar i{display:block;height:100%;width:0;background:#C9E27A}
+.cm{background:#1E2522;border-radius:34px;padding:34px;display:flex;gap:24px;align-items:center;color:#fff}.cm .av{width:96px;height:96px;border-radius:50%;background:linear-gradient(135deg,#8BBF7A,#2E6B4F);flex:none}.cm small{font:600 28px Sch;color:#9AA39E;display:block}.cm .w{font:800 76px Sch;letter-spacing:.04em}
+.brand{display:flex;align-items:center;gap:24px;font:800 52px Sch;color:#fff;margin-top:30px}.brand img{width:110px;height:110px;border-radius:50%;background:#fff;padding:10px;object-fit:contain}.brand small{display:block;font:600 30px JBM;color:#FF6B1A;letter-spacing:.1em}
+.fine{font:600 28px JBM;letter-spacing:.08em;text-transform:uppercase;opacity:.6}
+.cal{background:#fff;color:#121815;border-radius:34px;padding:30px;display:flex;gap:28px;align-items:center;box-shadow:0 30px 80px -20px rgba(0,0,0,.4)}.cal .d{width:150px;border-radius:22px;overflow:hidden;text-align:center;border:3px solid #1D4A37;flex:none}.cal .d small{display:block;background:#1D4A37;color:#fff;font:600 24px JBM;padding:8px 0}.cal .d b{display:block;font:800 76px Sch;padding:6px 0}.cal .tx b{font:800 44px Sch;color:#1D4A37;display:block}.cal .tx p{font:600 32px Sch;color:#6B746F}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;z-index:40;pointer-events:none}
+#bar{position:absolute;left:0;top:0;height:10px;background:#FF6B1A;z-index:30}
+#tag{position:absolute;top:70px;left:80px;z-index:25;display:flex;gap:16px;align-items:center;color:#fff;font:700 30px Sch}#tag img{width:62px;height:62px;border-radius:50%;background:#fff;object-fit:contain;padding:6px}
+</style></head><body><div id="v"><div id="bar"></div><div id="tag"><img src="../assets/logo.webp"><span>@havtaliallc</span></div><div class="sc ink" id="s0"><div class="glow"></div><div class="it" data-k="kicker"><div class="k">Home service owners</div></div><div class="it" data-k="t"><div class="t ">No website?</div></div><div class="it" data-k="t"><div class="t ">You're <em>invisible.</em></div></div></div><div class="sc sand" id="s1"><div class="glow"></div><div class="it" data-k="kicker"><div class="k">Before they call you</div></div><div class="it" data-k="t"><div class="t m">Homeowners <em>Google you</em> first.</div></div><div class="it" data-k="sub"><div class="sub">No site = no trust = no call.</div></div></div><div class="sc forest" id="s2"><div class="glow"></div><div class="it" data-k="kicker"><div class="k">Today only</div></div><div class="it" data-k="t"><div class="t m">A full website for your business.</div></div><div class="it" data-k="sub"><div class="sub">To get high-quality leads.</div></div></div><div class="sc orange" id="s3"><div class="glow"></div><div class="it" data-k="kicker"><div class="k">Today only</div></div><div class="it" data-k="big"><div class="big w">$49</div></div><div class="it" data-k="t"><div class="t m">per month</div></div><div class="it" data-k="pill"><div class="pill">TODAY ONLY</div></div></div><div class="sc ink" id="s4"><div class="glow"></div><div class="it" data-k="t"><div class="t m">Want it?</div></div><div class="it" data-k="cta"><div class="cm"><div class="av"></div><div><small>Comment</small><div class="w" id="w">BOOK</div></div><div style="margin-left:auto;font-size:56px;color:#E2462E">♥</div></div><div class="brand"><img src="../assets/logo.webp"><div>Havtalia<small>Estimates for home service</small></div></div></div></div><div id="flash"></div></div><script>var DUR=22;var S=[[0, 3.6, []], [3.6, 8, []], [8, 13.5, []], [13.5, 18, []], [18, 22, []]];var CNT=null;
 function cl(x){return x<0?0:x>1?1:x}
+function bk(t,a,b){var x=cl((t-a)/(b-a)),c1=1.9,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)}
 function e(t,a,b){var x=cl((t-a)/(b-a));return 1-Math.pow(1-x,3)}
-function bk(t,a,b){var x=cl((t-a)/(b-a)),c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)}
-function $(id){return document.getElementById(id)}
-function st(el,o,y,s){el.style.opacity=o;el.style.transform="translateY("+(y||0)+"px) scale("+(s==null?1:s)+")"}
+function $(i){return document.getElementById(i)}
+var SC=S.map(function(s,i){return $("s"+i)});
 function render(t){
  $("bar").style.width=(t/DUR*100)+"%";
- S.forEach(function(s,i){var o=0;if(t>=s[0]&&t<s[1])o=1;if(i>0&&t>=s[0]&&t<s[0]+.25)o=e(t,s[0],s[0]+.25);$("s"+i).style.opacity=o;});
- // s0
- document.querySelectorAll("#s0 .h div").forEach(function(d,i){var a=.15+i*.3;st(d,e(t,a,a+.35),(1-bk(t,a,a+.5))*110);});
- st(document.querySelector("#s0 .k"),e(t,0,.4),(1-e(t,0,.4))*30);
- var q="plumber near me",k=Math.floor(cl((t-2.4)/1.4)*q.length);$("q").textContent=q.slice(0,k)+((t*2|0)%2&&k<q.length?"|":"");
- st($("srch"),e(t,2.2,2.6),(1-e(t,2.2,2.6))*60);
- st($("res"),e(t,4.0,4.4),(1-e(t,4.0,4.4))*30);
- // s1
- var b=S[1][0];st(document.querySelector("#s1 .h"),e(t,b,b+.4),(1-e(t,b,b+.4))*40);
- st($("ph1"),e(t,b+.1,b+.6),(1-bk(t,b+.1,b+.7))*300);
- st($("hero"),e(t,b+.7,b+1.0),0);
- [["k1",1.1],["k2",1.8],["k3",2.5]].forEach(function(p){var a=b+p[1];var el=$(p[0]);el.style.opacity=e(t,a,a+.3);el.style.transform="translateX("+((1-bk(t,a,a+.45))*-200)+"px)";});
- // s2
- b=S[2][0];st(document.querySelector("#s2 .k"),e(t,b,b+.3),0);
- st($("big"),e(t,b+.05,b+.4),(1-bk(t,b+.05,b+.6))*80,.6+.4*bk(t,b+.05,b+.6));
- st($("sub"),e(t,b+.7,b+1.1),(1-e(t,b+.7,b+1.1))*30);
- st($("pill"),e(t,b+1.3,b+1.6),0,1+.06*Math.sin(t*10));
- // s3
- b=S[3][0];st(document.querySelector("#s3 .h"),e(t,b,b+.4),(1-e(t,b,b+.4))*40);
- st(document.querySelector("#s3 .ph"),e(t,b+.1,b+.5),(1-e(t,b+.1,b+.5))*80);
- $("callb").style.transform="scale("+(1+.05*Math.sin(t*8))+")";
- st($("ntf"),e(t,b+1.8,b+2.1),(1-bk(t,b+1.8,b+2.4))*-200);
- // s4
- b=S[4][0];st(document.querySelector("#s4 .h"),e(t,b,b+.5),(1-e(t,b,b+.5))*50);
- st($("tod"),e(t,b+.5,b+.8),0,1+.05*Math.sin(t*9));
- st($("cm"),e(t,b+1,b+1.4),(1-bk(t,b+1,b+1.5))*80);
- var word="BOOK",kk=Math.floor(cl((t-(b+1.5))/0.7)*4);$("w").textContent=word.slice(0,kk)+((t*2|0)%2&&kk<4?"|":"");
- document.querySelector(".heart").style.transform="scale("+(1+.5*Math.max(0,1-Math.abs(t-(b+2.5))*4))+")";
- st($("brand"),e(t,b+3,b+3.5),(1-bk(t,b+3,b+3.6))*60);
- $("tag").style.opacity=(t<S[1][0]||(t>=S[2][0]&&t<S[3][0]))?1:0;
- var c=CH.filter(function(c){return t>=c[0]&&t<c[1]})[0],sp=document.querySelector("#cap span");
- if(c){sp.style.display="inline-block";sp.innerHTML=c[2].map(function(w){return KEY.test(w)?"<b>"+w+"</b>":w}).join(" ");}else sp.style.display="none";
+ var fl=0;
+ S.forEach(function(s,i){var el=SC[i],on=t>=s[0]&&t<s[1];el.style.opacity=on?1:0;
+  if(t>=s[0]&&t<s[0]+.12)fl=Math.max(fl,.55*(1-(t-s[0])/.12));
+  if(!on)return;var its=el.querySelectorAll(".it");var lt=t-s[0];
+  el.style.transform="scale("+(1+0.035*lt/(s[1]-s[0]))+")";
+  its.forEach(function(it,j){var a=.12+j*.42,p=bk(lt,a,a+.5),o=cl((lt-a)/.18);
+   it.style.opacity=o;it.style.transform="translateY("+((1-p)*90)+"px) scale("+(.82+.18*p)+")";});
+ });
+ $("flash").style.opacity=fl;
+ var w=$("w");if(w){var sI=S.length-1,b=S[sI][0];var k=Math.floor(cl((t-(b+1.2))/.6)*4);w.textContent="BOOK".slice(0,k)+((t*2|0)%2&&k<4?"|":"");}
+ if(CNT){var c=$("cnt");if(c){var x=cl((t-CNT.a)/(CNT.b-CNT.a));c.textContent=Math.round(CNT.to*(1-Math.pow(1-x,2)));}
+  var bi=document.querySelector(".bar i");if(bi&&CNT){bi.style.width=(100*cl((t-CNT.a)/(CNT.b-CNT.a)))+"%";}}
+ var hide=(t>=S[S.length-1][0]);$("tag").style.opacity=hide?0:1;var dk=S.some(function(s,i){return t>=s[0]&&t<s[1]&&SC[i].classList.contains("sand")});$("tag").style.color=dk?"#121815":"#fff";
 }
-render(0);
-</script></body></html>
+render(0);</script></body></html>
