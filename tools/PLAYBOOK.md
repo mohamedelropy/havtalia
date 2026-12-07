@@ -16,7 +16,7 @@ Instructions for the daily content run. Havtalia LLC is Mohamed Elroby's agency:
   `https://raw.githubusercontent.com/mohamedelropy/havtalia/main/media/YYYY-MM/<file>` as the media URL. Never put client names, phone numbers or private data in this repo.
 - **GHL** (MCP connector "GHL"): location `94Oe2XPx1Kw9MMguPAQH` (havtalia llc), userId/createdBy `1ImaIV4pC1Cs5dNKjlKe`. Operation `create-post`.
   - Facebook page: `68b57ff68a85b976bec20353_94Oe2XPx1Kw9MMguPAQH_621245324396607_page`
-  - Instagram: `68b580734270a43fd4fa911d_94Oe2XPx1Kw9MMguPAQH_17841400959198021`
+  - Instagram (@havtalia.agency, current): `6b154f159b5e371bed2ddad6_94Oe2XPx1Kw9MMguPAQH_17841451273219709` (the old IG account `68b580734270a43fd4fa911d_..._17841400959198021` has an expired token and fails with "account not found"; use only the new one)
   - LinkedIn (Mohamed's profile): `68b5809f8a85b9b208c29a26_94Oe2XPx1Kw9MMguPAQH_RUXxiRvTvR_profile`
   - YouTube (@havtaliamarketing): `6af353696c5574ec85ec8981_94Oe2XPx1Kw9MMguPAQH_UCvTNddQsz9iwK6Z5MjwAQDw_profile`
   - Re-check accounts with `get-account` each run (TikTok may be added later; post videos there too when it appears).
