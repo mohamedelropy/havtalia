@@ -1,0 +1,212 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:"Fraunces";src:url(../node_modules/@fontsource-variable/fraunces/files/fraunces-latin-full-normal.woff2) format("woff2");font-weight:100 900}
+@font-face{font-family:"Fraunces";src:url(../node_modules/@fontsource-variable/fraunces/files/fraunces-latin-full-italic.woff2) format("woff2");font-weight:100 900;font-style:italic}
+@font-face{font-family:"Sch";src:url(../node_modules/@fontsource/schibsted-grotesk/files/schibsted-grotesk-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:"Sch";src:url(../node_modules/@fontsource/schibsted-grotesk/files/schibsted-grotesk-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:"JBM";src:url(../node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-600-normal.woff2);font-weight:600}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#121815}
+#v{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Sch}
+#stage{position:absolute;inset:0}
+.sc{position:absolute;inset:0;opacity:0;overflow:hidden}
+.ink{background:#121815;color:#F4F1EA}.forest{background:#1D4A37;color:#F4F1EA}.orange{background:#FF6B1A;color:#121815}.sand{background:#F4F1EA;color:#121815}
+.grid{position:absolute;inset:-200px;background-image:linear-gradient(rgba(255,255,255,.05) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.05) 2px,transparent 2px);background-size:90px 90px}
+.sand .grid{background-image:linear-gradient(rgba(0,0,0,.05) 2px,transparent 2px),linear-gradient(90deg,rgba(0,0,0,.05) 2px,transparent 2px)}
+.abs{position:absolute;left:80px;right:80px}
+.w{display:inline-block;will-change:transform}
+.k{font:600 36px JBM;letter-spacing:.16em;text-transform:uppercase;color:#FF6B1A}
+.forest .k{color:#C9E27A}.orange .k{color:#121815}
+.h{font:680 150px/.98 Fraunces;letter-spacing:-.02em}
+.h em{font-style:italic;color:#FF6B1A}.forest .h em{color:#C9E27A}
+/* s0 */
+#stop{position:absolute;left:0;right:0;top:640px;text-align:center;font:800 330px/1 Fraunces;color:#FF6B1A;letter-spacing:-.03em}
+.nt{position:absolute;left:110px;right:110px;height:150px;background:#fff;border-radius:34px;display:flex;align-items:center;gap:26px;padding:0 30px;color:#121815;box-shadow:0 30px 70px -20px rgba(0,0,0,.6)}
+.nt .ic{width:88px;height:88px;border-radius:22px;background:#E2462E;display:grid;place-items:center;font-size:48px;color:#fff;flex:none}
+.nt b{font:800 44px Sch;display:block}.nt p{font:600 30px Sch;color:#6B746F}
+.nt .tm{margin-left:auto;font:600 28px JBM;color:#9AA39E}
+#badge{position:absolute;right:70px;width:120px;height:120px;border-radius:50%;background:#E2462E;color:#fff;font:800 64px Sch;display:grid;place-items:center;z-index:5;box-shadow:0 0 0 10px rgba(226,70,46,.25)}
+#under{height:16px;background:#FF6B1A;border-radius:8px;transform-origin:left}
+/* s1 */
+#br{position:absolute;left:110px;right:110px;top:900px;height:640px;background:#F4F1EA;border-radius:30px;overflow:hidden;box-shadow:0 40px 90px -20px rgba(0,0,0,.55)}
+#br .top{height:64px;background:#E4E0D6;display:flex;gap:14px;align-items:center;padding:0 26px}
+#br .top i{width:22px;height:22px;border-radius:50%;background:#C9C3B5}
+#br .top span{margin-left:16px;flex:1;height:34px;border-radius:17px;background:#fff;font:600 22px JBM;color:#6B746F;display:flex;align-items:center;padding-left:20px}
+.bk{position:absolute}
+#nav{left:30px;right:30px;top:90px;height:56px;display:flex;justify-content:space-between;align-items:center;font:800 32px Sch;color:#1D4A37}
+#nav small{font:600 22px Sch;color:#6B746F;letter-spacing:.04em}
+#hero{left:30px;right:30px;top:170px;height:230px;border-radius:22px;background:linear-gradient(135deg,#1D4A37,#2E6B4F);color:#fff;padding:30px}
+#hero b{font:700 54px/1.05 Fraunces;display:block}#hero p{font:600 26px Sch;opacity:.8;margin-top:10px}
+#cta{left:30px;top:425px;background:#FF6B1A;color:#fff;font:800 34px Sch;padding:22px 36px;border-radius:999px}
+#stars{right:40px;top:440px;font:800 34px Sch;color:#E8A317}
+#cur{position:absolute;width:60px;height:60px;z-index:4}
+#rip{position:absolute;width:40px;height:40px;border-radius:50%;border:6px solid #fff}
+/* s2 */
+#price{position:absolute;left:0;right:0;top:560px;text-align:center;font:800 420px/1 Fraunces;color:#fff;letter-spacing:-.05em;text-shadow:0 20px 0 rgba(0,0,0,.12)}
+#per{position:absolute;left:50%;top:1100px;background:#121815;color:#C9E27A;font:800 64px Sch;padding:22px 50px;border-radius:999px;white-space:nowrap}
+.cf{position:absolute;width:26px;height:44px;border-radius:6px;left:540px;top:800px}
+/* s3 */
+#stamp{position:absolute;left:50%;top:720px;width:700px;margin-left:-350px;border:20px solid #E2462E;border-radius:40px;color:#E2462E;text-align:center;padding:20px 0 30px}
+#stamp b{display:block;font:800 300px/1 Fraunces;letter-spacing:-.04em}
+#stamp small{display:block;font:800 60px Sch;letter-spacing:.12em}
+/* s4 */
+.slot{position:absolute;width:170px;height:170px;border-radius:30px;background:rgba(255,255,255,.08);border:4px solid rgba(255,255,255,.2);display:grid;place-items:center;font:800 64px Sch;color:rgba(255,255,255,.4)}
+.slot.t{background:#E2462E;border-color:#E2462E;color:#fff}
+.slot .x{position:absolute;font:800 26px JBM;letter-spacing:.1em;color:#fff;bottom:16px;opacity:0}
+#four{position:absolute;left:0;right:0;top:1180px;text-align:center}
+#four b{font:800 240px/1 Fraunces;color:#C9E27A}#four span{font:800 96px Fraunces;color:#fff;margin-left:20px}
+/* s5 */
+.cm{position:absolute;left:80px;right:80px;top:860px;background:#121815;border-radius:40px;padding:40px;display:flex;gap:28px;align-items:center;color:#fff}
+.cm .av{width:110px;height:110px;border-radius:50%;background:linear-gradient(135deg,#8BBF7A,#2E6B4F);flex:none}
+.cm small{font:600 32px Sch;color:#9AA39E;display:block}.cm .w2{font:800 110px Sch;letter-spacing:.05em}
+#heart{margin-left:auto;font-size:90px;color:#E2462E}
+#arrow{position:absolute;left:0;right:0;top:1140px;text-align:center;font-size:120px}
+.brand{position:absolute;left:80px;top:1340px;display:flex;align-items:center;gap:24px;font:800 52px Sch;color:#fff}
+.brand img{width:110px;height:110px;border-radius:50%;background:#fff;padding:10px;object-fit:contain}
+.brand small{display:block;font:600 30px JBM;color:#C9E27A;letter-spacing:.1em}
+/* global */
+#flash{position:absolute;inset:0;background:#fff;opacity:0;z-index:40;pointer-events:none}
+#bar{position:absolute;left:0;top:0;height:12px;background:#FF6B1A;z-index:30}
+#tag{position:absolute;top:70px;left:80px;z-index:25;display:flex;gap:16px;align-items:center;color:#fff;font:700 30px Sch}
+#tag img{width:62px;height:62px;border-radius:50%;background:#fff;object-fit:contain;padding:6px}
+#cap{position:absolute;left:60px;right:60px;bottom:220px;text-align:center;z-index:35}
+#cap span{display:inline-block;background:rgba(10,14,12,.9);color:#fff;font:800 60px/1.2 Sch;padding:16px 32px;border-radius:22px;box-shadow:0 12px 40px rgba(0,0,0,.35)}
+#cap b{color:#C9E27A}
+#vig{position:absolute;inset:0;z-index:20;pointer-events:none;background:radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.35))}
+</style></head><body><div id="v"><div id="bar"></div>
+<div id="tag"><img src="../assets/logo.webp"><span>havtalia.agency</span></div>
+<div id="stage">
+ <!-- S0 hook -->
+ <div class="sc ink" id="s0"><div class="grid"></div>
+  <div id="stop">STOP</div>
+  <div class="abs" style="top:300px"><div class="h" id="h0"><span class="w">No</span> <span class="w"><em>website?</em></span></div></div>
+  <div class="abs" style="top:520px"><div class="k" style="font-size:40px;letter-spacing:.08em;white-space:nowrap;color:#F4F1EA" id="lose">You're losing jobs every day</div><div id="under" style="margin-top:14px;width:760px"></div></div>
+  <div class="nt" id="n0" style="top:700px"><div class="ic">✆</div><div><b>Missed call</b><p>Homeowner · needs a quote</p></div><div class="tm">2:14 PM</div></div>
+  <div class="nt" id="n1" style="top:880px"><div class="ic">✆</div><div><b>Missed call</b><p>"Do you have a website?"</p></div><div class="tm">3:40 PM</div></div>
+  <div class="nt" id="n2" style="top:1060px"><div class="ic">✆</div><div><b>Missed call</b><p>Booked with a competitor</p></div><div class="tm">5:02 PM</div></div>
+  <div id="badge" style="top:640px">0</div>
+ </div>
+ <!-- S1 website builds -->
+ <div class="sc forest" id="s1"><div class="grid"></div>
+  <div class="abs" style="top:330px"><div class="k" id="k1">We build it for you</div><div class="h" style="font-size:128px;margin-top:24px" id="h1"><span class="w">A</span> <span class="w">full</span> <span class="w">website</span> <span class="w">for</span> <span class="w">your</span> <span class="w"><em>business.</em></span></div></div>
+  <div id="br"><div class="top"><i></i><i></i><i></i><span>yourcompany.com</span></div>
+   <div class="bk" id="nav">Your Company<small>Services · Reviews · Contact</small></div>
+   <div class="bk" id="hero"><b>Trusted local pros.<br>Fast estimates.</b><p>Roofing · Tree · HVAC · Plumbing</p></div>
+   <div class="bk" id="cta">Book an estimate</div>
+   <div class="bk" id="stars">★★★★★</div>
+   <div id="rip"></div>
+   <svg id="cur" viewBox="0 0 24 24"><path d="M4 2l16 10-7 1.5L9.5 21z" fill="#fff" stroke="#121815" stroke-width="1.5"/></svg>
+  </div>
+ </div>
+ <!-- S2 price -->
+ <div class="sc orange" id="s2"><div class="grid"></div>
+  <div class="abs" style="top:430px;text-align:center"><div class="k" style="font-size:48px" id="k2">For only</div></div>
+  <div id="price">$0</div>
+  <div id="per">per month</div>
+  <div id="cfs"></div>
+ </div>
+ <!-- S3 stamp -->
+ <div class="sc sand" id="s3"><div class="grid"></div>
+  <div class="abs" style="top:430px;text-align:center"><div class="k" style="font-size:52px;color:#1D4A37" id="k3">Setup fee</div></div>
+  <div id="stamp"><b>$0</b><small>ZERO. NONE.</small></div>
+ </div>
+ <!-- S4 spots -->
+ <div class="sc ink" id="s4"><div class="grid"></div>
+  <div class="abs" style="top:400px;text-align:center"><div class="k" style="font-size:48px" id="k4">First 10 clients only</div></div>
+  <div id="slots"></div>
+  <div id="four"><b>4</b><span>spots left</span></div>
+ </div>
+ <!-- S5 CTA -->
+ <div class="sc forest" id="s5"><div class="grid"></div>
+  <div class="abs" style="top:430px"><div class="k" id="k5">Claim yours now</div><div class="h" style="font-size:120px;margin-top:24px" id="h5"><span class="w">Before</span> <span class="w">they're</span> <span class="w"><em>gone.</em></span></div></div>
+  <div class="cm" id="cm"><div class="av"></div><div><small>Comment</small><div class="w2" id="bw">BOOK</div></div><div id="heart">♥</div></div>
+  <div id="arrow" style="color:#C9E27A;font:800 110px Sch">▲</div>
+  <div class="brand" id="brand"><img src="../assets/logo.webp"><div>Havtalia<small>Websites · Ads · Booked estimates</small></div></div>
+ </div>
+</div>
+<div id="vig"></div><div id="cap"><span></span></div><div id="flash"></div></div>
+<script>
+var DUR=19;
+var SC=[[0,4.35],[4.35,6.75],[6.75,8.85],[8.85,10.35],[10.35,15.3],[15.3,19]];
+var HITS=[[0.15,26],[1.3,10],[1.55,14],[7.25,34],[9.0,30],[13.55,30],[15.95,10]];
+var VO=[[0.15,"STOP SCROLLING!",0.95],[1.25,"No website? You're losing jobs every single day.",2.95],
+ [4.4,"So we'll build a full website for your business.",2.3],[6.8,"For just $49 a month!",1.85],
+ [8.9,"And $0 setup fee.",1.3],[10.4,"But only for the first 10 clients. 6 are taken. Only 4 spots left!",4.65],
+ [15.4,"Comment BOOK right now, before they're gone!",2.1]];
+function cl(x){return x<0?0:x>1?1:x}
+function eo(x){x=cl(x);return 1-Math.pow(1-x,3)}
+function bk(x){x=cl(x);var c1=2.2,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)}
+function $(i){return document.getElementById(i)}
+function slam(el,t,ts,big){var p=(t-ts)/0.2;if(p<0){el.style.opacity=0;return}el.style.opacity=1;var s=1+(1-eo(p))*(big||1.8);el.style.transform="scale("+s+")";el.style.filter="blur("+((1-eo(p))*10)+"px)"}
+function pop(el,t,ts,dy){var p=(t-ts)/0.35;if(p<0){el.style.opacity=0;return}el.style.opacity=cl(p*4);var b=bk(p);el.style.transform="translateY("+((1-b)*(dy||120))+"px) scale("+(.6+.4*b)+")"}
+function slide(el,t,ts,dx){var p=(t-ts)/0.3;if(p<0){el.style.opacity=0;return}el.style.opacity=1;el.style.transform="translateX("+((1-bk(p))*dx)+"px)"}
+function words(id,t,ts,gap,big){var ws=$(id).querySelectorAll(".w");ws.forEach(function(w,i){slam(w,t,ts+i*gap,big)})}
+// confetti
+var CF=[],cc=["#fff","#121815","#C9E27A","#1D4A37","#F4F1EA"];
+for(var i=0;i<34;i++){var d=document.createElement("div");d.className="cf";d.style.background=cc[i%5];$("cfs").appendChild(d);
+ var a=(i/34)*Math.PI*2+((i*37)%10)/20;CF.push([d,Math.cos(a)*(900+((i*53)%400)),Math.sin(a)*(900+((i*71)%400))-500,(i*47)%360])}
+// slots
+var SL=[];for(var i=0;i<10;i++){var d=document.createElement("div");d.className="slot";d.innerHTML=(i+1)+'<span class="x">TAKEN</span>';
+ var c=i%5,r=(i/5|0);d.style.left=(80+c*190)+"px";d.style.top=(600+r*200)+"px";$("slots").appendChild(d);SL.push(d)}
+// captions
+var CH=[];VO.forEach(function(v){var w=v[1].split(" "),n=Math.ceil(w.length/3),per=v[2]/n;for(var i=0;i<n;i++)CH.push([v[0]+i*per,v[0]+(i+1)*per,w.slice(i*3,i*3+3),per]);});
+var HOT=/\$|BOOK|4|10|6|website|jobs|STOP|gone|full/;
+function capr(t){var sp=document.querySelector("#cap span");var c=CH.filter(function(c){return t>=c[0]&&t<c[1]})[0];
+ if(!c){sp.style.opacity=0;return}sp.style.opacity=1;var k=Math.min(c[2].length-1,Math.floor((t-c[0])/c[3]*c[2].length));
+ sp.innerHTML=c[2].map(function(w,i){return i==k||HOT.test(w)?"<b>"+w+"</b>":w}).join(" ");
+ var p=cl((t-c[0])/.1);sp.style.transform="scale("+(0.85+0.15*bk(p))+") rotate("+((1-p)*-3)+"deg)";}
+function render(t){
+ $("bar").style.width=(t/DUR*100)+"%";
+ // scenes + transitions
+ var fl=0,cur=0;
+ SC.forEach(function(s,i){var el=$("s"+i),on=t>=s[0]&&t<s[1];el.style.opacity=on?1:0;if(on)cur=i;
+  if(on){var lt=t-s[0],p=eo(lt/0.25);el.style.transform="scale("+(1.14-0.14*p+0.02*lt/(s[1]-s[0]))+") rotate("+((1-p)*(i%2?2:-2))+"deg)";el.style.filter="blur("+((1-p)*12)+"px)";
+   el.querySelector(".grid").style.transform="translateY("+(-(lt*40)%90)+"px)";}
+  if(i>0&&t>=s[0]&&t<s[0]+.14)fl=Math.max(fl,.6*(1-(t-s[0])/.14));});
+ // shake
+ var sx=0,sy=0;HITS.forEach(function(h){var d=t-h[0];if(d>=0&&d<.5){var a=h[1]*Math.exp(-d*9);sx+=a*Math.sin(d*90);sy+=a*Math.cos(d*77)}});
+ $("stage").style.transform="translate("+sx+"px,"+sy+"px)";
+ HITS.forEach(function(h){var d=t-h[0];if(d>=0&&d<.1&&h[1]>25)fl=Math.max(fl,.5*(1-d/.1))});
+ $("flash").style.opacity=fl;
+ // S0
+ var st=$("stop");if(t<1.25){slam(st,t,0.15,3);var g=t<0.6?Math.sin(t*90)*14:0;st.style.textShadow=g?(g+"px 0 #E2462E,"+(-g)+"px 0 #36C5F0"):"none";st.style.top="640px"}
+ else{var p=eo((t-1.25)/.25);st.style.opacity=1-p;st.style.transform="scale("+(1-0.5*p)+") translateY("+(-500*p)+"px)";}
+ words("h0",t,1.3,.25,2.2);
+ slide($("lose"),t,2.0,-900);$("under").style.transform="scaleX("+eo((t-2.6)/.4)+")";
+ pop($("n0"),t,2.4);pop($("n1"),t,2.8);pop($("n2"),t,3.2);
+ var bd=$("badge");var nb=t<2.4?0:t<2.8?1:t<3.2?2:3;bd.textContent=nb;pop(bd,t,2.4,0);if(t>2.4){var q=Math.max(0,1-((t-2.4)%0.4)/0.15);bd.style.transform+=" scale("+(1+0.25*q)+")"}
+ // S1
+ slide($("k1"),t,4.4,-700);words("h1",t,4.45,.1,1.6);
+ var br=$("br");var p1=(t-4.7)/.35;br.style.opacity=p1>0?1:0;br.style.transform="translateY("+((1-bk(p1))*300)+"px) scale("+(.7+.3*bk(p1))+")";
+ pop($("nav"),t,4.95,40);pop($("hero"),t,5.15,60);pop($("cta"),t,5.4,60);pop($("stars"),t,5.6,40);
+ var cu=$("cur"),pc=eo((t-5.7)/.4);cu.style.opacity=t>5.7?1:0;cu.style.left=(700-380*pc)+"px";cu.style.top=(600-130*pc)+"px";
+ var rp=$("rip"),dr=t-6.15;rp.style.opacity=dr>0&&dr<.4?1-dr/.4:0;var rs=1+dr*8;rp.style.left=(330-20)+"px";rp.style.top=(480-20)+"px";rp.style.transform="scale("+rs+")";
+ if(dr>0&&dr<.15)$("cta").style.transform="scale(.92)";
+ // S2
+ slam($("k2"),t,6.8,1.2);
+ var pr=$("price"),pp=cl((t-6.8)/.45);pr.textContent="$"+Math.round(49*eo(pp));
+ if(t<7.25){pr.style.transform="scale("+(0.8+0.2*pp)+")";pr.style.opacity=t>6.78?1:0}else{var q=eo((t-7.25)/.25);pr.style.transform="scale("+(1.35-0.35*q)+") rotate("+((1-q)*-4)+"deg)";pr.style.opacity=1}
+ var pe=$("per"),p2=(t-7.55)/.3;pe.style.opacity=p2>0?1:0;pe.style.transform="translateX(-50%) translateX("+((1-bk(p2))*900)+"px) rotate("+((1-cl(p2))*8)+"deg)";
+ CF.forEach(function(c){var d=t-7.25;if(d<0||d>1.6){c[0].style.opacity=0;return}c[0].style.opacity=1-d/1.6;
+  c[0].style.transform="translate("+(c[1]*eo(d/1.2))+"px,"+(c[2]*eo(d/1.2)+900*d*d)+"px) rotate("+(c[3]+d*720)+"deg)"});
+ // S3
+ slide($("k3"),t,8.9,800);
+ var sm=$("stamp"),ps=(t-9.0)/.18;if(ps<0)sm.style.opacity=0;else{sm.style.opacity=1;var q=eo(ps);sm.style.transform="scale("+(2.4-1.4*q)+") rotate("+(-8-(1-q)*10)+"deg)"}
+ // S4
+ slam($("k4"),t,10.4,1.2);
+ SL.forEach(function(d,i){pop(d,t,10.6+i*.06,80);var tk=12.05+i*.17;if(i<6&&t>=tk){d.classList.add("t");var q=eo((t-tk)/.15);d.style.transform="scale("+(1.25-0.25*q)+")";d.querySelector(".x").style.opacity=q}
+  else{d.classList.remove("t");d.querySelector(".x").style.opacity=0;
+   if(i>=6&&t>13.55){var g=0.5+0.5*Math.sin((t-13.55)*10);d.style.borderColor="#C9E27A";d.style.color="#C9E27A";d.style.boxShadow="0 0 "+(20+30*g)+"px rgba(201,226,122,"+(.4+.4*g)+")"}
+   else{d.style.borderColor="";d.style.color="";d.style.boxShadow=""}}});
+ slam($("four"),t,13.55,2.5);
+ // S5
+ slide($("k5"),t,15.4,-700);words("h5",t,16.6,.18,1.8);
+ pop($("cm"),t,15.5,150);
+ var bw=$("bw"),nk=Math.floor(cl((t-15.75)/.6)*4);bw.textContent="BOOK".slice(0,nk)+((t*3|0)%2&&nk<4?"|":"");
+ var hp=(t-16.35)/.3;$("heart").style.transform="scale("+(hp<0?0:bk(hp)*(1+0.15*Math.max(0,Math.sin((t-16.35)*8))))+")";
+ var ar=$("arrow");ar.style.opacity=t>16.5?1:0;ar.style.transform="translateY("+(Math.abs(Math.sin((t-16.5)*6))*-40)+"px)";
+ pop($("brand"),t,17.3,80);
+ $("tag").style.opacity=(cur==5||t<1.25)?0:1;$("tag").style.color=cur==3?"#121815":"#fff";
+ capr(t);
+}
+render(0);
+</script></body></html>
