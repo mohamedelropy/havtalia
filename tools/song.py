@@ -3,7 +3,7 @@ import numpy as np, sys, soundfile as sf
 SR=44100; out=sys.argv[1]; DUR=float(sys.argv[2])
 N=int(SR*DUR); L=np.zeros(N); R=np.zeros(N)
 B=0.45  # beat seconds
-DROP=12*B
+DROPB=int(sys.argv[3]); DROP=DROPB*B
 rng=np.random.default_rng(7)
 def add(sig,t,pan=0.0,g=1.0):
     i=int(t*SR)
@@ -61,7 +61,7 @@ for b8 in range(int(DROP/B*2),total_beats*2):
     n=int(B/2*SR*0.9); s=saw(note(m),n,(0,0.08,-0.08))*env(n,0.004,0.12)
     add(lp(s,0.5),t0,0.15*((-1)**b8),0.16)
 # --- bass offbeat in drop
-for b in range(12,total_beats):
+for b in range(DROPB,total_beats):
     t0=b*B+B/2; m=bassn[(b//4)%4]; n=int(B/2*SR*0.95); t=np.arange(n)/SR
     s=np.tanh(2.5*(np.sin(2*np.pi*note(m)*t)+0.4*np.sin(4*np.pi*note(m)*t)))*env(n,0.005,0.2)
     add(s,t0,0,0.42)
@@ -69,15 +69,15 @@ for b in range(12,total_beats):
 K=kick(); C=clap()
 for b in range(total_beats):
     t0=b*B
-    if b>=4 and (b<11 or b>=12): add(K,t0,0,0.95 if b>=12 else 0.7)
-    if b>=12 and b%2==1: add(C,t0,0,0.8)
-    if b>=12: add(hat(True),t0+B/2,0.2,1)
+    if b>=4 and (b<DROPB-1 or b>=DROPB): add(K,t0,0,0.95 if b>=DROPB else 0.7)
+    if b>=DROPB and b%2==1: add(C,t0,0,0.8)
+    if b>=DROPB: add(hat(True),t0+B/2,0.2,1)
     if b>=6:
         for k in range(4): add(hat(),t0+k*B/4,-0.25,0.9 if k%2 else 0.5)
 # snare roll build beats 8-12
-t=8*B
+t=(DROPB-4)*B
 while t<DROP-0.01:
-    frac=(t-8*B)/(4*B); step=B/2 if frac<.5 else (B/4 if frac<.8 else B/8)
+    frac=(t-(DROPB-4)*B)/(4*B); step=B/2 if frac<.5 else (B/4 if frac<.8 else B/8)
     add(C,t,0,0.25+0.5*frac); t+=step
 # riser noise 0..DROP
 n=int(DROP*SR); tt=np.arange(n)/SR
@@ -89,7 +89,7 @@ add(r*(tt/DROP)**2*0.35,0,0,1)
 def impact():
     n=int(1.6*SR); t=np.arange(n)/SR
     return (np.sin(2*np.pi*(40+60*np.exp(-t*6))*t)*np.exp(-t*2.5)+0.4*rng.standard_normal(n)*np.exp(-t*8))*0.8
-for ti in (DROP, 15.4): add(impact(),ti,0,0.8)
+for ti in (DROP, float(sys.argv[4])): add(impact(),ti,0,0.8)
 mix=np.stack([L,R],1)
 fo=int(1.5*SR); mix[-fo:]*=np.linspace(1,0,fo)[:,None]
 mix=np.tanh(mix/np.max(np.abs(mix))*1.6)/np.tanh(1.6)*0.92
