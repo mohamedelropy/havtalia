@@ -3,7 +3,7 @@
 import subprocess, sys, os
 silent,out,dur,tdir=sys.argv[1],sys.argv[2],float(sys.argv[3]),sys.argv[4]
 segs=[(s.split(':')[0],float(s.split(':')[1])) for s in sys.argv[5:]]
-music=os.path.join(os.path.dirname(os.path.abspath(__file__)),'assets','music.mp3')
+music=os.environ.get('MUSIC') or os.path.join(os.path.dirname(os.path.abspath(__file__)),'assets','music.mp3')
 cmd=['ffmpeg','-v','error','-y','-i',silent,'-stream_loop','-1','-i',music]
 for s,_ in segs: cmd+=['-i',f'{tdir}/{s}.wav']
 fc=[f'[{k+2}:a]aresample=44100,aformat=channel_layouts=stereo,adelay={int(st*1000)}|{int(st*1000)}[s{k}]' for k,(s,st) in enumerate(segs)]
