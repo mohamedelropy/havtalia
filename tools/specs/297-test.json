@@ -1,0 +1,61 @@
+{
+ "slug": "297-test",
+ "keys": "BOOK|297|refund|two|2",
+ "scenes": [
+  {
+   "vo": "Burned by marketing agencies before? Good. Don't trust us. Test us.",
+   "head": "Don't trust us. *Test us.*",
+   "icon": "🔥",
+   "theme": "ink",
+   "shake": true
+  },
+  {
+   "vo": "Two hundred ninety seven dollars. Two real appointments from Facebook ads, in your area.",
+   "head": "*$297* → 2 real appointments",
+   "bullets": [
+    [
+     "📣",
+     "Facebook & Instagram ads"
+    ],
+    [
+     "📅",
+     "Booked on your calendar"
+    ]
+   ],
+   "icon": "💵",
+   "theme": "forest"
+  },
+  {
+   "vo": "Don't get two? Full refund, or we keep working until you do.",
+   "head": "No appointments? *No risk.*",
+   "bullets": [
+    [
+     "💸",
+     "Full refund"
+    ],
+    [
+     "🔁",
+     "Or we keep working"
+    ]
+   ],
+   "icon": "🛡️",
+   "theme": "sand"
+  },
+  {
+   "vo": "Plumbers, roofers, tree crews, painters. Comment BOOK and run your test.",
+   "head": "Comment *BOOK*",
+   "bullets": [
+    [
+     "🔧",
+     "Plumbing, roofing, HVAC"
+    ],
+    [
+     "🌳",
+     "Tree, painting, landscaping"
+    ]
+   ],
+   "icon": "👇",
+   "theme": "orange"
+  }
+ ]
+}

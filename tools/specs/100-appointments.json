@@ -1,0 +1,55 @@
+{
+ "slug": "100-appointments",
+ "keys": "BOOK|100|90",
+ "scenes": [
+  {
+   "vo": "What if you had a hundred appointments next quarter?",
+   "head": "*100* appointments next quarter?",
+   "icon": "📈",
+   "theme": "ink",
+   "shake": true
+  },
+  {
+   "vo": "That's our offer. We can bring you a hundred appointments with customers in ninety days.",
+   "head": "100 in *90 days.*",
+   "bullets": [
+    [
+     "📣",
+     "Ads with your real crew"
+    ],
+    [
+     "📲",
+     "Every lead followed up in minutes"
+    ],
+    [
+     "📅",
+     "Estimates on your calendar"
+    ]
+   ],
+   "icon": "🎯",
+   "theme": "forest"
+  },
+  {
+   "vo": "Results vary by market, so we start with a small test, so you can see it work first.",
+   "head": "See it work *first.*",
+   "bullets": [
+    [
+     "💵",
+     "$297 test"
+    ],
+    [
+     "📅",
+     "2 real appointments"
+    ]
+   ],
+   "icon": "🧪",
+   "theme": "sand"
+  },
+  {
+   "vo": "Home service owners, want in? Comment BOOK.",
+   "head": "Want in? *BOOK.*",
+   "icon": "🚀",
+   "theme": "orange"
+  }
+ ]
+}

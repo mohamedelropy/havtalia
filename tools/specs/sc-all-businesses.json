@@ -1,0 +1,61 @@
+{
+ "slug": "sc-all-businesses",
+ "keys": "BOOK|one|all",
+ "scenes": [
+  {
+   "vo": "He trusted us with one business. Then he handed us the rest.",
+   "head": "One business. *Then the rest.*",
+   "icon": "🔑",
+   "theme": "ink",
+   "shake": true
+  },
+  {
+   "vo": "A tree service owner in South Carolina tested us with his tree company first.",
+   "head": "He started with *one.*",
+   "bullets": [
+    [
+     "🌳",
+     "His tree company first"
+    ],
+    [
+     "🧪",
+     "A small test"
+    ]
+   ],
+   "icon": "🧪",
+   "theme": "forest"
+  },
+  {
+   "vo": "He liked what he saw, so he hired us for his other businesses too.",
+   "head": "Then he hired us for *more.*",
+   "bullets": [
+    [
+     "👀",
+     "He liked what he saw"
+    ],
+    [
+     "🤝",
+     "Hired us for his other businesses"
+    ]
+   ],
+   "icon": "🤝",
+   "theme": "sand"
+  },
+  {
+   "vo": "Start with one. Comment BOOK, and run your test.",
+   "head": "Start with *one.*",
+   "bullets": [
+    [
+     "💵",
+     "$297 → 2 appointments"
+    ],
+    [
+     "🔁",
+     "Refund or we keep working"
+    ]
+   ],
+   "icon": "👇",
+   "theme": "orange"
+  }
+ ]
+}

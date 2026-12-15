@@ -1,0 +1,65 @@
+{
+ "slug": "nj-6-hours",
+ "keys": "BOOK|6|Facebook|hours|estimates",
+ "scenes": [
+  {
+   "vo": "Facebook ads don't work in your area? A tree service owner in New Jersey thought the same.",
+   "head": "\"Facebook ads don't work *here.*\"",
+   "icon": "🤔",
+   "theme": "ink",
+   "shake": true
+  },
+  {
+   "vo": "So we ran a test. Six hours later, two estimates were on his calendar.",
+   "head": "*6 hours* later…",
+   "bullets": [
+    [
+     "📅",
+     "2 estimates booked"
+    ],
+    [
+     "⏱️",
+     "Just 6 hours"
+    ]
+   ],
+   "icon": "⚡",
+   "theme": "forest"
+  },
+  {
+   "vo": "He closed one of them, then signed with us for a month.",
+   "head": "Then it got *real.*",
+   "bullets": [
+    [
+     "✅",
+     "He closed 1 estimate"
+    ],
+    [
+     "🤝",
+     "Signed with us"
+    ]
+   ],
+   "icon": "🔥",
+   "theme": "sand"
+  },
+  {
+   "vo": "One client's result. Yours depends on your market. Want yours tested? Comment BOOK.",
+   "head": "Test *your* area.",
+   "bullets": [
+    [
+     "💵",
+     "$297 test"
+    ],
+    [
+     "📅",
+     "2 real appointments"
+    ],
+    [
+     "🔁",
+     "Refund or we keep working"
+    ]
+   ],
+   "icon": "👇",
+   "theme": "orange"
+  }
+ ]
+}

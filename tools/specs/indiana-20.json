@@ -1,0 +1,61 @@
+{
+ "slug": "indiana-20",
+ "keys": "BOOK|20|3|hours",
+ "scenes": [
+  {
+   "vo": "Twenty dollars. That's all this tree service owner spent to test us.",
+   "head": "*$20.* That's all.",
+   "icon": "😮",
+   "theme": "ink",
+   "shake": true
+  },
+  {
+   "vo": "Ten hours later, three real appointments were booked, and he went out to all three.",
+   "head": "10 hours. *3 appointments.*",
+   "bullets": [
+    [
+     "💵",
+     "$20 in ad spend"
+    ],
+    [
+     "📅",
+     "3 real appointments"
+    ],
+    [
+     "🚚",
+     "He showed up to all 3"
+    ]
+   ],
+   "icon": "⏱️",
+   "theme": "forest"
+  },
+  {
+   "vo": "After the test, he signed with us. One client's result. Yours depends on your market.",
+   "head": "After the test, *he signed.*",
+   "bullets": [
+    [
+     "🤝",
+     "Signed with us"
+    ]
+   ],
+   "icon": "✅",
+   "theme": "sand"
+  },
+  {
+   "vo": "Want to test it like he did? Two hundred ninety seven dollars, two appointments, or your money back. Comment BOOK.",
+   "head": "Test it *like he did.*",
+   "bullets": [
+    [
+     "💵",
+     "$297 → 2 appointments"
+    ],
+    [
+     "🔁",
+     "Refund or we keep working"
+    ]
+   ],
+   "icon": "👇",
+   "theme": "orange"
+  }
+ ]
+}

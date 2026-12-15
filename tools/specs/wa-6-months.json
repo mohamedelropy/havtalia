@@ -1,0 +1,55 @@
+{
+ "slug": "wa-6-months",
+ "keys": "BOOK|test|6|months",
+ "scenes": [
+  {
+   "vo": "Scared to sign a long marketing contract? Smart. So was he.",
+   "head": "Scared of a *long contract?*",
+   "icon": "😬",
+   "theme": "ink",
+   "shake": true
+  },
+  {
+   "vo": "A tree service owner in Washington started with one test. Right after it, he signed for six months.",
+   "head": "One test. Then *6 months.*",
+   "bullets": [
+    [
+     "🧪",
+     "Started with 1 test"
+    ],
+    [
+     "🤝",
+     "Signed for 6 months"
+    ],
+    [
+     "✅",
+     "Still with us"
+    ]
+   ],
+   "icon": "📅",
+   "theme": "forest"
+  },
+  {
+   "vo": "That's one client's story. Results depend on your market. Want to run the same test?",
+   "head": "Run the *same test.*",
+   "bullets": [
+    [
+     "💵",
+     "$297 → 2 appointments"
+    ],
+    [
+     "🔁",
+     "Refund or we keep working"
+    ]
+   ],
+   "icon": "🧪",
+   "theme": "sand"
+  },
+  {
+   "vo": "Comment BOOK and start small.",
+   "head": "Start small. *BOOK.*",
+   "icon": "👇",
+   "theme": "orange"
+  }
+ ]
+}

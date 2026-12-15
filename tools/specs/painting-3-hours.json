@@ -1,0 +1,55 @@
+{
+ "slug": "painting-3-hours",
+ "keys": "BOOK|3|hours|weeks",
+ "scenes": [
+  {
+   "vo": "Painting contractors, how long until a new ad brings you a customer?",
+   "head": "Ad to customer: *how long?*",
+   "icon": "🎨",
+   "theme": "ink",
+   "shake": true
+  },
+  {
+   "vo": "Most owners think it takes weeks. For one painting company we work with, the first customer came three hours after launch.",
+   "head": "Not 3 weeks. *3 hours.*",
+   "bullets": [
+    [
+     "⏱️",
+     "First customer: 3 hours after launch"
+    ],
+    [
+     "🎨",
+     "One painting company"
+    ]
+   ],
+   "icon": "⚡",
+   "theme": "forest"
+  },
+  {
+   "vo": "That's one client's result. Want to see what your area can do?",
+   "head": "What can *your area* do?",
+   "bullets": [
+    [
+     "💵",
+     "$297 test"
+    ],
+    [
+     "📅",
+     "2 real appointments"
+    ],
+    [
+     "🔁",
+     "Refund or we keep working"
+    ]
+   ],
+   "icon": "🗺️",
+   "theme": "sand"
+  },
+  {
+   "vo": "Comment BOOK, and let's find out.",
+   "head": "Comment *BOOK*",
+   "icon": "👇",
+   "theme": "orange"
+  }
+ ]
+}
