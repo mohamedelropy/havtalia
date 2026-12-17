@@ -1,0 +1,18 @@
+{
+ "slug": "old-quotes",
+ "keys": "BOOK|quotes|January|yes",
+ "scenes": [
+  {"vo": "Slow week between the holidays? There may be money sitting in your old quotes.",
+   "head": "Slow week? Open your *old quotes.*", "icon": "📂", "theme": "ink", "shake": true},
+  {"vo": "Pull every estimate that never answered. Send a short text. Still thinking about that job? We have time in January.",
+   "head": "Send *one short text.*",
+   "bullets": [["📂", "Pull unanswered estimates"], ["💬", "\"Still thinking about it?\""], ["📅", "\"We have January openings\""]],
+   "icon": "", "theme": "forest"},
+  {"vo": "Example math. Twenty old quotes, two say yes, fifteen hundred dollars a job. That's three thousand dollars. Plug in your own numbers.",
+   "head": "Example: *$3,000*",
+   "bullets": [["📄", "20 old quotes"], ["✅", "2 say yes"], ["💵", "$1,500 a job"]],
+   "icon": "", "theme": "sand"},
+  {"vo": "Want new leads followed up and booked for you? Comment BOOK.",
+   "head": "Want it *done for you?*", "icon": "👇", "theme": "orange"}
+ ]
+}
