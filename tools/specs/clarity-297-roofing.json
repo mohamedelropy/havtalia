@@ -1,0 +1,84 @@
+{
+ "dur": 19,
+ "scenes": [
+  {
+   "bg": "dark",
+   "start": 0,
+   "end": 5,
+   "items": [
+    {
+     "k": "label",
+     "t": "Home service owners"
+    },
+    {
+     "k": "h",
+     "t": "Test this on your roofing company for"
+    },
+    {
+     "k": "stat",
+     "t": "$297"
+    },
+    {
+     "k": "chain",
+     "icons": [
+      "\ud83d\udce3",
+      "\ud83d\udcdd",
+      "\ud83d\udcac",
+      "\ud83d\udcc5"
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "dark",
+   "start": 5,
+   "end": 11,
+   "items": [
+    {
+     "k": "label",
+     "t": "What you get"
+    },
+    {
+     "k": "h",
+     "c": "m",
+     "t": "*2 real appointments* in your area."
+    },
+    {
+     "k": "sub",
+     "t": "Booked by us. You show up and give the estimate."
+    }
+   ]
+  },
+  {
+   "bg": "green",
+   "start": 11,
+   "end": 15,
+   "items": [
+    {
+     "k": "h",
+     "c": "m",
+     "t": "Don&rsquo;t get 2? *Full refund,* or we keep working until you do."
+    }
+   ]
+  },
+  {
+   "bg": "light",
+   "start": 15,
+   "end": 19,
+   "items": [
+    {
+     "k": "h",
+     "c": "m",
+     "t": "*Start the test.*"
+    },
+    {
+     "k": "pill",
+     "t": "Comment BOOK"
+    },
+    {
+     "k": "cta"
+    }
+   ]
+  }
+ ]
+}

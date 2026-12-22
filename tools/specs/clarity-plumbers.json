@@ -1,0 +1,111 @@
+{
+ "dur": 19,
+ "scenes": [
+  {
+   "bg": "dark",
+   "start": 0,
+   "end": 5,
+   "items": [
+    {
+     "k": "label",
+     "t": "Example \u00b7 Home service owners"
+    },
+    {
+     "k": "time",
+     "t": "6:15",
+     "ap": "AM"
+    },
+    {
+     "k": "msg",
+     "who": "them",
+     "t": "Hi, my water heater is leaking in the garage. Can someone come today?"
+    }
+   ]
+  },
+  {
+   "bg": "dark",
+   "start": 5,
+   "end": 11,
+   "items": [
+    {
+     "k": "h",
+     "c": "s",
+     "t": "Same message. *Three plumbers.*"
+    },
+    {
+     "k": "race",
+     "rows": [
+      [
+       "Plumber 1",
+       "Replied in minutes",
+       "BOOKED",
+       1
+      ],
+      [
+       "Plumber 2",
+       "Replied that evening",
+       "TOO LATE",
+       0
+      ],
+      [
+       "Plumber 3",
+       "Never replied",
+       "NOTHING",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "green",
+   "start": 11,
+   "end": 15,
+   "items": [
+    {
+     "k": "h",
+     "t": "Same ad. Same lead. *Different company won.*",
+     "c": "m"
+    },
+    {
+     "k": "sub",
+     "t": "The first reply books the estimate."
+    }
+   ]
+  },
+  {
+   "bg": "light",
+   "start": 15,
+   "end": 19,
+   "items": [
+    {
+     "k": "h",
+     "c": "m",
+     "t": "We text back and book it *for you.*"
+    },
+    {
+     "k": "chain",
+     "icons": [
+      "\ud83d\udce3",
+      "\ud83d\udcdd",
+      "\ud83d\udcac",
+      "\ud83d\udcc5"
+     ],
+     "labels": [
+      "Ad",
+      "Lead",
+      "Text back",
+      "Booked"
+     ]
+    },
+    {
+     "k": "pill",
+     "t": "Comment BOOK"
+    },
+    {
+     "k": "cta"
+    }
+   ]
+  }
+ ]
+}

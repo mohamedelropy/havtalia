@@ -52,6 +52,11 @@ mkdir -p ~/kokoro && cd ~/kokoro && curl -sLO https://github.com/thewh1teagle/ko
 6. **Offer**: what Havtalia does, who it's for, how to start (comment BOOK / book a call at https://app.havtalia.com).
 Rotate pillars; no two days in a row from the same pillar. Hooks in the first 2 seconds/first line, written to home service owners across trades ("Home service owners:", "Plumbers, roofers, tree guys:", "If your crew is sitting idle…").
 
+## Reel series style (Mohamed, 2026-12-22/23: wants views like @clarityventuresco)
+- One bold-type reel a day, no voiceover, 19 s, made with `tools/make_clarity.py` (spec in `tools/specs/clarity-*.json`; render with `render_video.js`, then `music.sh`; cover via `node cover.js <html> <jpg> 2.5`). Need `NODE_PATH=$(npm root -g)` to use the preinstalled Chromium.
+- Two repeatable series, swap the trade each time (roofing, plumbing, HVAC, tree service, landscaping, painting, fencing): **"Test this on your {trade} company for $297"** (real offer, wording from the Dec 17/18 posts) and **"Same message. Three {trade}s."** (Example scenario, labeled "Example" on screen and in the caption, never a real client, no invented numbers). Add new series only with real proof from the inbox.
+- Hook in the first 2 seconds, big type, one idea, CTA Comment BOOK. Post reels every day; if the day already has a 12:30 PM ET feed post, schedule the reel at 6:30 PM ET (its story 5 min later), otherwise 12:30 PM ET.
+
 ## Captions
 - **FB/IG**: hook line, 3-6 short lines of value, CTA "Comment BOOK 👇" (or "DM us ESTIMATE"), then 8-12 hashtags.
 - **LinkedIn**: written for owners/operators, a short story or lesson with numbers, arrows for steps, CTA to comment BOOK or message Mohamed, 4-6 hashtags.
