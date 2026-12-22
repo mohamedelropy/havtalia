@@ -1,0 +1,78 @@
+{
+ "dur": 19,
+ "scenes": [
+  {
+   "bg": "light",
+   "start": 0,
+   "end": 5,
+   "items": [
+    {
+     "k": "label",
+     "t": "Example \u00b7 Weekend leads"
+    },
+    {
+     "k": "time",
+     "t": "Sat 11:40",
+     "ap": "AM"
+    },
+    {
+     "k": "h",
+     "c": "m",
+     "t": "The office is closed. *The ad isn&rsquo;t.*"
+    }
+   ]
+  },
+  {
+   "bg": "dark",
+   "start": 5,
+   "end": 11,
+   "items": [
+    {
+     "k": "msg",
+     "who": "them",
+     "t": "Can you quote a fence replacement this week?"
+    },
+    {
+     "k": "msg",
+     "who": "me",
+     "t": "Hi! Yes. Tue 10 or Wed 2 for a free estimate?"
+    },
+    {
+     "k": "sub",
+     "t": "Reply fast, offer two times, done."
+    }
+   ]
+  },
+  {
+   "bg": "green",
+   "start": 11,
+   "end": 15,
+   "items": [
+    {
+     "k": "h",
+     "c": "m",
+     "t": "Monday morning is *too late* for a Saturday lead."
+    }
+   ]
+  },
+  {
+   "bg": "dark",
+   "start": 15,
+   "end": 19,
+   "items": [
+    {
+     "k": "h",
+     "c": "m",
+     "t": "We follow up *while you&rsquo;re off.*"
+    },
+    {
+     "k": "pill",
+     "t": "Comment BOOK"
+    },
+    {
+     "k": "cta"
+    }
+   ]
+  }
+ ]
+}
